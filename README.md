@@ -17,52 +17,6 @@ SmartSpend AI is a Flutter-based personal finance management app that helps user
 - PDF reports in the selected app language
 - Multilingual UI support including English, Urdu, Arabic, Farsi, German, Chinese, French, Spanish, Turkish, and Hindi
 
-## Screenshots
-
-> Keep the `screenshots/` folder in the project root so these images appear correctly on GitHub.
-
-<table>
-  <tr>
-    <td><b>Dashboard</b></td>
-    <td><b>Dashboard Overview</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/dashboard.png" width="300" /></td>
-    <td><img src="screenshots/dashboard_overview.png" width="300" /></td>
-  </tr>
-  <tr>
-    <td><b>Quick Actions</b></td>
-    <td><b>Add Expense</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/quick_actions.png" width="300" /></td>
-    <td><img src="screenshots/add_expense.png" width="300" /></td>
-  </tr>
-  <tr>
-    <td><b>Expense History</b></td>
-    <td><b>Analytics</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/expense_history.png" width="300" /></td>
-    <td><img src="screenshots/analytics.png" width="300" /></td>
-  </tr>
-  <tr>
-    <td><b>Currency Exchange</b></td>
-    <td><b>Settings</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/currency_exchange.png" width="300" /></td>
-    <td><img src="screenshots/settings.png" width="300" /></td>
-  </tr>
-  <tr>
-    <td><b>Recent Activity</b></td>
-    <td><b>Receipt Scanner</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/recent_activity.png" width="300" /></td>
-    <td><img src="screenshots/receipt_scanner.png" width="300" /></td>
-  </tr>
-</table>
 
 ## Tech Stack
 
@@ -221,7 +175,7 @@ flutter build web
 
 ## Author
 
-Developed by Mohsin Sayyad.
+Developed by Zainab Ehsan.
 
 ## License
 
