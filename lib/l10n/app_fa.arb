@@ -1,0 +1,23 @@
+{
+  "@@locale": "fa",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "برنامه بارگیری نشد. لطفاً خطاهای ترمینال را بررسی کنید.",
+  "settings": "تنظیمات",
+  "language": "زبان",
+  "languageSubtitle": "زبان مورد نظر برنامه را انتخاب کنید",
+  "chooseLanguage": "انتخاب زبان",
+  "chooseLanguageMessage": "زبانی را که می‌خواهید در SmartSpend AI استفاده کنید انتخاب کنید.",
+  "languageChanged": "زبان به {language} تغییر کرد.",
+  "english": "انگلیسی",
+  "urdu": "اردو",
+  "arabic": "عربی",
+  "persian": "فارسی",
+  "german": "آلمانی",
+  "chinese": "چینی",
+  "french": "فرانسوی",
+  "spanish": "اسپانیایی",
+  "turkish": "ترکی",
+  "hindi": "هندی",
+  "cancel": "لغو",
+  "ok": "باشه"
+}

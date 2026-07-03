@@ -1,0 +1,23 @@
+{
+  "@@locale": "de",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "Die App konnte nicht geladen werden. Bitte prüfen Sie die Terminalfehler.",
+  "settings": "Einstellungen",
+  "language": "Sprache",
+  "languageSubtitle": "Wählen Sie Ihre bevorzugte App-Sprache",
+  "chooseLanguage": "Sprache auswählen",
+  "chooseLanguageMessage": "Wählen Sie die Sprache aus, die Sie in SmartSpend AI verwenden möchten.",
+  "languageChanged": "Sprache wurde auf {language} geändert.",
+  "english": "Englisch",
+  "urdu": "Urdu",
+  "arabic": "Arabisch",
+  "persian": "Persisch",
+  "german": "Deutsch",
+  "chinese": "Chinesisch",
+  "french": "Französisch",
+  "spanish": "Spanisch",
+  "turkish": "Türkisch",
+  "hindi": "Hindi",
+  "cancel": "Abbrechen",
+  "ok": "OK"
+}

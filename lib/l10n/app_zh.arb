@@ -1,0 +1,23 @@
+{
+  "@@locale": "zh",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "应用加载失败。请检查终端错误。",
+  "settings": "设置",
+  "language": "语言",
+  "languageSubtitle": "选择你偏好的应用语言",
+  "chooseLanguage": "选择语言",
+  "chooseLanguageMessage": "选择你想在 SmartSpend AI 中使用的语言。",
+  "languageChanged": "语言已更改为 {language}。",
+  "english": "英语",
+  "urdu": "乌尔都语",
+  "arabic": "阿拉伯语",
+  "persian": "波斯语",
+  "german": "德语",
+  "chinese": "中文",
+  "french": "法语",
+  "spanish": "西班牙语",
+  "turkish": "土耳其语",
+  "hindi": "印地语",
+  "cancel": "取消",
+  "ok": "确定"
+}

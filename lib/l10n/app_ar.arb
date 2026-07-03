@@ -1,0 +1,23 @@
+{
+  "@@locale": "ar",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "فشل تحميل التطبيق. يرجى التحقق من أخطاء الطرفية.",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "languageSubtitle": "اختر لغة التطبيق المفضلة لديك",
+  "chooseLanguage": "اختر اللغة",
+  "chooseLanguageMessage": "اختر اللغة التي تريد استخدامها في SmartSpend AI.",
+  "languageChanged": "تم تغيير اللغة إلى {language}.",
+  "english": "الإنجليزية",
+  "urdu": "الأردية",
+  "arabic": "العربية",
+  "persian": "الفارسية",
+  "german": "الألمانية",
+  "chinese": "الصينية",
+  "french": "الفرنسية",
+  "spanish": "الإسبانية",
+  "turkish": "التركية",
+  "hindi": "الهندية",
+  "cancel": "إلغاء",
+  "ok": "حسناً"
+}

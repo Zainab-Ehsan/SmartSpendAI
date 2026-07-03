@@ -1,0 +1,23 @@
+{
+  "@@locale": "hi",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "ऐप लोड नहीं हो सका। कृपया टर्मिनल त्रुटियां जांचें।",
+  "settings": "सेटिंग्स",
+  "language": "भाषा",
+  "languageSubtitle": "अपनी पसंदीदा ऐप भाषा चुनें",
+  "chooseLanguage": "भाषा चुनें",
+  "chooseLanguageMessage": "SmartSpend AI में उपयोग करने के लिए भाषा चुनें।",
+  "languageChanged": "भाषा {language} में बदल दी गई।",
+  "english": "अंग्रेज़ी",
+  "urdu": "उर्दू",
+  "arabic": "अरबी",
+  "persian": "फ़ारसी",
+  "german": "जर्मन",
+  "chinese": "चीनी",
+  "french": "फ्रेंच",
+  "spanish": "स्पेनिश",
+  "turkish": "तुर्की",
+  "hindi": "हिन्दी",
+  "cancel": "रद्द करें",
+  "ok": "ठीक है"
+}

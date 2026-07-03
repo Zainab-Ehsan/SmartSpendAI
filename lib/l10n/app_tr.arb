@@ -1,0 +1,23 @@
+{
+  "@@locale": "tr",
+  "appTitle": "SmartSpend AI",
+  "appFailed": "Uygulama yüklenemedi. Lütfen terminal hatalarını kontrol edin.",
+  "settings": "Ayarlar",
+  "language": "Dil",
+  "languageSubtitle": "Tercih ettiğiniz uygulama dilini seçin",
+  "chooseLanguage": "Dil Seç",
+  "chooseLanguageMessage": "SmartSpend AI içinde kullanmak istediğiniz dili seçin.",
+  "languageChanged": "Dil {language} olarak değiştirildi.",
+  "english": "İngilizce",
+  "urdu": "Urduca",
+  "arabic": "Arapça",
+  "persian": "Farsça",
+  "german": "Almanca",
+  "chinese": "Çince",
+  "french": "Fransızca",
+  "spanish": "İspanyolca",
+  "turkish": "Türkçe",
+  "hindi": "Hintçe",
+  "cancel": "İptal",
+  "ok": "Tamam"
+}

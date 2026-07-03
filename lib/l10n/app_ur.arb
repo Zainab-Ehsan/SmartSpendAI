@@ -1,0 +1,23 @@
+{
+  "@@locale": "ur",
+  "appTitle": "اسمارٹ اسپینڈ AI",
+  "appFailed": "ایپ لوڈ نہیں ہو سکی۔ براہ کرم ٹرمینل کی خرابی چیک کریں۔",
+  "settings": "سیٹنگز",
+  "language": "زبان",
+  "languageSubtitle": "اپنی پسندیدہ ایپ زبان منتخب کریں",
+  "chooseLanguage": "زبان منتخب کریں",
+  "chooseLanguageMessage": "SmartSpend AI کے لیے اپنی پسندیدہ زبان منتخب کریں۔",
+  "languageChanged": "زبان {language} میں تبدیل ہو گئی۔",
+  "english": "English",
+  "urdu": "اردو",
+  "arabic": "عربی",
+  "persian": "فارسی",
+  "german": "جرمن",
+  "chinese": "چینی",
+  "french": "فرانسیسی",
+  "spanish": "ہسپانوی",
+  "turkish": "ترکی",
+  "hindi": "ہندی",
+  "cancel": "منسوخ",
+  "ok": "ٹھیک ہے"
+}
